@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  Studente di Computer Science presso <strong>Università La Sapienza di Roma</strong><br>
+  Laureato in Informatica | Studente Magistrale in Computer Science presso <strong>Università La Sapienza di Roma</strong><br>
 </p>
 
 📝 [**Il mio Notion**](https://observant-card-0a9.notion.site/My-University-Notion-1239ae1a711641cf979900bdc39b2b2f?source=copy_link)

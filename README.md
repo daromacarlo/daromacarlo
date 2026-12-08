@@ -5,12 +5,13 @@
 </h1>
 
 <p align="center">
-  Laureato in Informatica · Studente Magistrale in Computer Science presso <strong>Sapienza Università di Roma</strong><br>
-  Interessi principali: <strong>Sicurezza informatica</strong> · <strong>Reti</strong> · <strong>Programmazione a basso livello</strong> · <strong>Architetture</strong>
+  Laureato in Informatica e studente magistrale in Computer Science alla <strong>Sapienza Università di Roma</strong><br>
+  Ambiti di interesse: <strong>Sicurezza informatica</strong> · <strong>Reti</strong> · <strong>Programmazione a basso livello</strong> · <strong>Architetture</strong><br>
+  Passioni fuori dal codice: <strong>Motori</strong> · <strong>Orologeria d'epoca</strong> · <strong>Musica (trombonista)</strong>
 </p>
 
 <p align="center">
-  Appunti: <a href="https://observant-card-0a9.notion.site/My-University-Notion-1239ae1a711641cf979900bdc39b2b2f?source=copy_link"><strong> Notion</strong></a>
+  Appunti universitari: <a href="https://observant-card-0a9.notion.site/My-University-Notion-1239ae1a711641cf979900bdc39b2b2f?source=copy_link"><strong>Notion</strong></a>
   &nbsp;|&nbsp;
-  Mail: <a href="mailto:daromacarlo@gmail.com">daromacarlo@gmail.com</a>
+  Contatti: <a href="mailto:daromacarlo@gmail.com">daromacarlo@gmail.com</a>
 </p>

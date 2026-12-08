@@ -5,9 +5,12 @@
 </h1>
 
 <p align="center">
-  Laureato in Informatica | Studente Magistrale in Computer Science presso <strong>Università La Sapienza di Roma</strong><br>
+  Laureato in Informatica · Studente Magistrale in Computer Science presso <strong>Sapienza Università di Roma</strong><br>
+  Interessi principali: <strong>Sicurezza informatica</strong> · <strong>Reti</strong> · <strong>Programmazione a basso livello</strong> · <strong>Architetture</strong>
 </p>
 
-📝 [**Il mio Notion**](https://observant-card-0a9.notion.site/My-University-Notion-1239ae1a711641cf979900bdc39b2b2f?source=copy_link)
-
-📧 Email: [daromacarlo@gmail.com](mailto:daromacarlo@gmail.com)
+<p align="center">
+  📝 <a href="https://observant-card-0a9.notion.site/My-University-Notion-1239ae1a711641cf979900bdc39b2b2f?source=copy_link"><strong>Appunti &amp; Notion</strong></a>
+  &nbsp;|&nbsp;
+  📧 <a href="mailto:daromacarlo@gmail.com">daromacarlo@gmail.com</a>
+</p>

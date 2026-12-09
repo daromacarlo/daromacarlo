@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  Laureato in Informatica e studente magistrale in Computer Science alla <strong>Sapienza Università di Roma</strong><br>
+  Laureato in Informatica e studente magistrale in Computer Science in <strong>Sapienza Università di Roma</strong><br>
   Ambiti di interesse: <strong>Sicurezza informatica</strong> · <strong>Reti</strong> · <strong>Programmazione a basso livello</strong> · <strong>Architetture</strong><br>
   Passioni fuori dal codice: <strong>Motori</strong> · <strong>Orologeria d'epoca</strong> · <strong>Musica (trombonista)</strong>
 </p>
